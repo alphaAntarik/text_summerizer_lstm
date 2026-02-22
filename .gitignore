@@ -1,0 +1,8 @@
+.env
+summerizer_venv/
+logs/
+.vscode/
+__pycache__/
+*.pyc
+data 
+artifacts

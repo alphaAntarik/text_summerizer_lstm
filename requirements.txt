@@ -1,0 +1,61 @@
+# -------------------------------
+# Core Data Science Stack (Py3.11)
+# -------------------------------
+pandas==2.1.4
+numpy==1.26.4
+scipy==1.11.4
+scikit-learn==1.3.2
+matplotlib==3.8.2
+
+# -------------------------------
+# Deep Learning (both backends)
+# -------------------------------
+# TensorFlow (you already use TF elsewhere)
+tensorflow==2.15.0
+# PyTorch for HF Trainer (CPU wheel installs by default on macOS-Intel)
+torch==2.4.0
+
+# -------------------------------
+# Hugging Face / NLP
+# -------------------------------
+transformers==4.42.4
+datasets==2.20.0
+accelerate==0.33.0
+evaluate==0.4.2
+rouge_score==0.1.2
+safetensors==0.4.4
+# (Optional; useful for some tokenizers/models like T5)
+sentencepiece==0.2.0
+
+# -------------------------------
+# IO / Serialization helpers for datasets
+# -------------------------------
+pyarrow==15.0.2
+protobuf>=3.20.3,<5.0.0
+
+# -------------------------------
+# Database Connectors
+# -------------------------------
+sqlalchemy==2.0.25
+mysql-connector-python==8.2.0
+
+# -------------------------------
+# Utilities
+# -------------------------------
+python-dotenv==1.0.0
+kagglehub==0.2.1
+ipykernel==6.28.0
+pandera[io]==0.17.1
+
+# -------------------------------
+# Web frameworks / Apps
+# -------------------------------
+flask==3.0.2
+flask_cors==4.0.0
+
+streamlit==1.31.0
+
+# -------------------------------
+# Editable/Local Package
+# -------------------------------
+-e .
