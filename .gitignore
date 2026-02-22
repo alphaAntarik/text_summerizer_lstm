@@ -1,0 +1,6 @@
+.env
+summerizer_venv
+data/
+logs
+.vscode
+artifacts
